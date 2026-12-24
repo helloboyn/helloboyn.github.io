@@ -21,10 +21,11 @@ links: [
 };
 const PAGES = [
 ["./", "About"],
+["news.html", "News"],
 ["publications.html", "Publications"],
 ["experience.html", "Experience"],
 ["projects.html", "Projects"],
-["service.html", "Professional Service"],
+["service.html", "Service"],
 ["assets/files/cv.pdf", "Resume"],
 ];
 (function () {
