@@ -66,7 +66,7 @@ return `<li>${l.href
 </ul>`;
 }
 const y = document.getElementById("year");
-if (y) y.textContent = new Date().getFullYear();
+if (y) y.textContent = Math.max(2027, new Date().getFullYear());
 })();
 (function () {
 const modal = document.createElement("div");
