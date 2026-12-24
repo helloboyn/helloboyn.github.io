@@ -24,6 +24,7 @@ const PAGES = [
 ["publications.html", "Publications"],
 ["experience.html", "Experience"],
 ["projects.html", "Projects"],
+["service.html", "Professional Service"],
 ["assets/files/cv.pdf", "Resume"],
 ];
 (function () {
