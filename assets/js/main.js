@@ -27,6 +27,7 @@ const PAGES = [
 ["projects.html", "Projects"],
 ["service.html", "Service"],
 ["assets/files/cv.pdf", "Resume"],
+["contact.html", "Contact"],
 ];
 (function () {
 const file = location.pathname.split("/").pop();
