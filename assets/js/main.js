@@ -183,7 +183,7 @@ const PAGES = [
     .then(d => {
       if (typeof d.value !== "number") return;
       sessionStorage.setItem("visit-counted", "1");
-      el.textContent = ` · ${d.value.toLocaleString("en-US")} visits`;
+      el.innerHTML = `<i class="fa-regular fa-eye" aria-hidden="true"></i>${d.value.toLocaleString("en-US")} ${d.value === 1 ? "visit" : "visits"}`;
       el.hidden = false;
     })
     .catch(() => {});
