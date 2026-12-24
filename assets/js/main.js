@@ -44,6 +44,17 @@ ${PAGES.map(([href, label]) =>
 `<li><a href="${href}"${href === here ? ' class="active" aria-current="page"' : ""}>${label}</a></li>`).join("")}
 </ul>
 </div>`;
+const nv = (document.querySelector('meta[name="news-version"]') || {}).content;
+if (nv) {
+try {
+if (here === "news.html") localStorage.setItem("newsSeen", nv);
+else if (localStorage.getItem("newsSeen") !== nv) {
+const a = nav.querySelector('a[href="news.html"]');
+if (a) { a.classList.add("has-news"); a.title = "New updates"; }
+nav.classList.add("has-news");
+}
+} catch (e) { /* storage blocked: skip the dot */ }
+}
 const burger = nav.querySelector(".burger");
 burger.addEventListener("click", () => {
 const open = nav.classList.toggle("open");
