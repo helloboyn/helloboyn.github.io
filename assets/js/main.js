@@ -11,6 +11,7 @@ links: [
 { icon: "fa-solid fa-scroll", text: "alphaXiv", href: "https://www.alphaxiv.org/@kshetrimayum-boynao-singh" },
 { icon: "fa-solid fa-book-open", text: "ACL Anthology", href: "https://aclanthology.org/people/kshetrimayum-boynao-singh/" },
 { icon: "fa-solid fa-clipboard-check", text: "OpenReview", href: "https://openreview.net/profile?id=~Kshetrimayum_Boynao_Singh1" },
+{ icon: "ai ai-researchgate", text: "ResearchGate", href: "https://www.researchgate.net/profile/Kshetrimayum-Boynao-Singh" },
 { icon: "fa-solid fa-globe", text: "Web of Science", href: "https://www.webofscience.com/wos/author/record/PLD-0330-2026" },
 { icon: "fa-brands fa-github", text: "GitHub", href: "https://github.com/helloboyn" },
 { icon: "fa-brands fa-linkedin", text: "LinkedIn", href: "https://www.linkedin.com/in/boynfrancis/" },
