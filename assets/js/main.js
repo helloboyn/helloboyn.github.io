@@ -27,6 +27,7 @@ const PAGES = [
 (function () {
 const file = location.pathname.split("/").pop();
 const here = (file === "" || file === "index.html") ? "./" : file;
+document.body.classList.add(here === "./" ? "is-home" : "is-sub");
 const nav = document.getElementById("top-nav");
 if (nav) {
 nav.innerHTML = `
@@ -54,9 +55,12 @@ onerror="this.replaceWith(Object.assign(document.createElement('span'),{classNam
 <h2 class="side-name">${PROFILE.name}</h2>
 <p class="side-role">${PROFILE.role}</p>
 <ul class="side-links">
-${PROFILE.links.map(l => `<li><i class="${l.icon}" aria-hidden="true"></i>${
-l.href ? `<a href="${l.href}"${l.href.startsWith("http") ? ' target="_blank" rel="noopener"' : ""}>${l.text}</a>` : `<span>${l.text}</span>`
-}</li>`).join("")}
+${PROFILE.links.map(l => {
+const inner = `<i class="${l.icon}" aria-hidden="true"></i><span class="lbl">${l.text}</span>`;
+return `<li>${l.href
+? `<a href="${l.href}" title="${l.text}" aria-label="${l.text}"${l.href.startsWith("http") ? ' target="_blank" rel="noopener"' : ""}>${inner}</a>`
+: `<span class="no-link">${inner}</span>`}</li>`;
+}).join("")}
 </ul>`;
 }
 const y = document.getElementById("year");
